@@ -85,7 +85,8 @@ target/
 __pycache__/
 local_settings.py
 
-.env
 db.sqlite3
 post.md
 media
+config.bat
+node_modules
